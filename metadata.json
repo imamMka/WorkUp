@@ -1,0 +1,6 @@
+{
+  "name": "To-Do List",
+  "description": "A modern, highly responsive To-Do List web application with interactive task boards, calendar select tools, and WhatsApp reminder alert triggers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
